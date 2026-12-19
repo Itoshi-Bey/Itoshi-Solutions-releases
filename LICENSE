@@ -1,0 +1,52 @@
+Pyrowh Control Center
+Copyright (c) 2026 Itoshi-Bey (Pyrowh). Tum haklari saklidir. / All rights reserved.
+
+------------------------------------------------------------------------
+TURKCE
+------------------------------------------------------------------------
+Bu yazilim, kaynak kodu, arayuzu, simgeleri ve belgeleri ("Yazilim")
+Itoshi-Bey'e (Pyrowh) aittir ve telif hakkiyla korunur. Bu bir acik kaynak
+lisansi DEGILDIR.
+
+Izin verilenler:
+  - Resmi olarak yayinlanan kurulum dosyalarini indirip kendi
+    bilgisayarinizda kisisel veya egitim amacli kurmak ve kullanmak.
+
+Yazili izin olmadan yasak olanlar:
+  - Yazilimin veya kaynak kodun tamaminin ya da bir kisminin kopyalanmasi,
+    degistirilmesi, dagitilmasi, yeniden yayinlanmasi, satilmasi,
+    kiralanmasi veya alt lisanslanmasi;
+  - Yazilimin bir kisminin baska bir urunde veya projede kullanilmasi;
+  - Tersine muhendislik, kaynak koda geri cevirme veya parcalarina ayirma
+    (yururlukteki yasanin acikca izin verdigi durumlar haric);
+  - Telif, lisans veya marka bildirimlerinin kaldirilmasi.
+
+Yazilim "OLDUGU GIBI", hicbir acik veya ortulu garanti olmadan saglanir.
+Hak sahibi, Yazilimin kullanimindan dogan hicbir zarardan sorumlu degildir.
+
+Izin talepleri icin: https://github.com/Itoshi-Bey
+
+------------------------------------------------------------------------
+ENGLISH
+------------------------------------------------------------------------
+This software, its source code, interface, icons and documentation (the
+"Software") are owned by Itoshi-Bey (Pyrowh) and protected by copyright.
+This is NOT an open-source license.
+
+You may:
+  - download the officially published installers and install and use them
+    on your own computer for personal or educational purposes.
+
+Without prior written permission you may not:
+  - copy, modify, distribute, republish, sell, rent or sublicense the
+    Software or its source code, in whole or in part;
+  - use any part of the Software in another product or project;
+  - reverse engineer, decompile or disassemble the Software, except where
+    applicable law expressly permits it;
+  - remove copyright, license or trademark notices.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Permission requests: https://github.com/Itoshi-Bey
